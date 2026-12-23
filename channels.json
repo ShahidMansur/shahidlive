@@ -5,6 +5,11 @@
     "type": "sports"
   },
   {
+    "name": "Deshe Bideshe",
+    "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
+    "type": "bd"
+  },
+  {
     "name": "T Sports",
     "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
     "type": "sports"
@@ -115,11 +120,6 @@
     "type": "bd"
   },
   {
-    "name": "Republic TV Bharat",
-    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8?e=1784102553&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8133079644fb0609090a409e519aaa73",
-    "type": "bd"
-  },
-  {
     "name": "India Today",
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
     "type": "bd"
@@ -180,11 +180,6 @@
     "type": "bd"
   },
   {
-    "name": "Sangeet Bangla",
-    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8?e=1784102630&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36c90e8e5a1cee8374378d93fb7c4971",
-    "type": "bd"
-  },
-  {
     "name": "TV9 Bangla",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
     "type": "bd"
@@ -195,8 +190,8 @@
     "type": "bd"
   },
   {
-    "name": "Rongeen TV",
-    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
+    "name": "R Plus",
+    "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
     "type": "bd"
   },
   {
@@ -255,28 +250,13 @@
     "type": "sports"
   },
   {
-    "name": "Peace TV Bangla",
-    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "News 21 Bangla TV",
-    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "Rajdhani TV",
-    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "Madani Channel Bangla",
-    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
-    "type": "bd"
-  },
-  {
     "name": "Ananda TV",
     "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "Boishakhi TV",
+    "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
     "type": "bd"
   },
   {
@@ -285,13 +265,43 @@
     "type": "bd"
   },
   {
+    "name": "Ekushey TV",
+    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "Madani Channel Bangla",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+    "type": "bd"
+  },
+  {
     "name": "Matribhumi TV",
     "url": "http://live.playmax.live/matribhumi/index.m3u8",
     "type": "bd"
   },
   {
-    "name": "NAN TV",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8",
+    "name": "Movie Bangla",
+    "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "My TV",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "News 21 Bangla TV",
+    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "Peace TV Bangla",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+    "type": "bd"
+  },
+  {
+    "name": "Rajdhani TV",
+    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
     "type": "bd"
   },
   {
@@ -302,26 +312,6 @@
   {
     "name": "Zee Bangla",
     "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "Ekushey TV",
-    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "My TV",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "Boishakhi TV",
-    "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
-    "type": "bd"
-  },
-  {
-    "name": "Movie Bangla",
-    "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
     "type": "bd"
   }
 ]
